@@ -1,5 +1,7 @@
 # Bagged ice for a home ice bath: pounds by tub size and tap temperature
 
+> Made by **DIVELUX Wellness** ([diveluxwellness.com](https://diveluxwellness.com/)) — a US store for portable cold plunge tubs, water chillers, portable saunas and red light therapy. Free tools: [diveluxwellness.com/tools](https://diveluxwellness.com/tools/).
+
 If you chill a home cold plunge with store ice instead of a chiller, the first question is how many bags to buy. This page gives a quick table, explains where the numbers come from and lists the things that make real results differ.
 
 ## Quick table: getting to 50 °F
